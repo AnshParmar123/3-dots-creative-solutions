@@ -20,7 +20,7 @@ const year = new Date().getFullYear();
       </div>
 
       <div class="ftr__col">
-        <p class="eyebrow">Reach</p>
+        <p class="eyebrow">Get in touch</p>
         {contact.phones.map((phone) => <a href={phone.href}>{phone.display}</a>)}
         <a href={`mailto:${contact.email}`}>{contact.email}</a>
       </div>
